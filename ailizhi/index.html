@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai荔枝官网_AI荔枝智能鲜果品牌_荔枝AI数字化供应链</title>
+<meta name="description" content="ai荔枝官网是AI荔枝智能鲜果品牌官方站点，提供荔枝AI数字化供应链、鲜果直采、智能冷链与会员订阅服务，让每一颗荔枝新鲜直达。">
+<meta name="keywords" content="ai荔枝官网,AI荔枝,荔枝AI,智能鲜果,荔枝供应链,荔枝订阅">
+<link rel="canonical" href="https://www.ailizhi.example/">
+<meta property="og:title" content="ai荔枝官网_AI荔枝智能鲜果品牌_荔枝AI数字化供应链">
+<meta property="og:description" content="ai荔枝官网，AI驱动的荔枝鲜果直采与智能冷链平台，覆盖产地溯源、订阅配送与品牌联名服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c3223f;
+  --brand-dark:#8e1329;
+  --brand-soft:#fdecef;
+  --accent:#1f7a5c;
+  --accent-soft:#e6f4ee;
+  --ink:#22262e;
+  --ink-2:#4c5464;
+  --line:#e3e6ec;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(34,38,46,.08);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand)}
+.logo .dot{
+  width:1.55rem;height:1.55rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ff7d92,var(--brand) 62%,var(--brand-dark));
+  box-shadow:0 0 0 4px var(--brand-soft);
+  flex:0 0 auto;
+}
+.logo small{font-size:.62rem;font-weight:600;color:var(--accent);letter-spacing:1px}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:2.6rem;height:2.4rem;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav ul{display:flex;gap:.35rem;align-items:center}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.cta{background:var(--brand);color:#fff}
+.nav a.cta:hover,.nav a.cta:focus-visible{background:var(--brand-dark);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(720px 320px at 88% -10%,rgba(195,34,63,.16),transparent 70%),
+    radial-gradient(620px 300px at 6% 110%,rgba(31,122,92,.14),transparent 70%),
+    #fbfcfe;
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.2rem;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#135540;border-radius:999px;
+  padding:.28rem .8rem;font-size:.8rem;font-weight:600;letter-spacing:.3px;
+}
+h1{font-size:clamp(1.75rem,3.6vw,2.6rem);line-height:1.32;margin:.9rem 0 .8rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font:inherit;font-weight:600;font-size:.95rem;
+  padding:.72rem 1.35rem;border-radius:11px;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(195,34,63,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.btn:focus-visible,.nav-toggle:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid rgba(195,34,63,.4);outline-offset:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;max-width:30rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem}
+.stat b{display:block;font-size:1.28rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.78rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{border-radius:18px;box-shadow:var(--shadow);width:100%}
+.hero-media .float{
+  position:absolute;left:-.6rem;bottom:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:.6rem .85rem;font-size:.8rem;color:var(--ink-2);
+  display:flex;gap:.5rem;align-items:center;max-width:14rem;
+}
+.hero-media .float strong{color:var(--brand-dark)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.9rem}
+.sec-head .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin:.35rem 0 .55rem;letter-spacing:.4px}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d7dbe4}
+.card .ico{
+  width:2.5rem;height:2.5rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.95rem;margin-bottom:.85rem;
+}
+.card.green .ico{background:var(--accent-soft);color:#135540}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:26rem}
+.search-box input{
+  flex:1;font:inherit;font-size:.93rem;padding:.65rem .9rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(195,34,63,.12)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  font:inherit;font-size:.86rem;cursor:pointer;padding:.45rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.count-note{font-size:.84rem;color:var(--ink-2);margin:0 0 1rem}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef1f6}
+.product .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.product:hover .thumb img{transform:scale(1.06)}
+.product .pill{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.93);
+  color:var(--brand-dark);font-size:.72rem;font-weight:700;padding:.2rem .55rem;border-radius:999px;
+}
+.product .body{padding:1rem 1.05rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product .body h3{margin:0}
+.product .body p{margin:0;color:var(--ink-2);font-size:.88rem;flex:1}
+.product .meta{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--ink-2)}
+.product .price{color:var(--brand-dark);font-weight:800;font-size:1rem}
+.actions{display:flex;gap:.5rem;margin-top:.35rem}
+.mini{
+  font:inherit;font-size:.82rem;cursor:pointer;border:1px solid var(--line);background:#fff;
+  border-radius:9px;padding:.35rem .7rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.mini.saved{background:var(--accent-soft);border-color:var(--accent);color:#135540;font-weight:600}
+.empty{display:none;text-align:center;color:var(--ink-2);padding:2.2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Timeline */
+.timeline{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1.2rem;display:grid;gap:1.4rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.68rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline .when{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.6px}
+.timeline p{margin:.25rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checks{display:grid;gap:.7rem;margin-top:1rem}
+.checks li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2)}
+.checks li::before{
+  content:"✓";flex:0 0 auto;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--accent-soft);color:#135540;font-size:.75rem;font-weight:800;display:grid;place-items:center;margin-top:.35rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:600;font-size:.98rem;cursor:pointer;
+  background:none;border:none;padding:.95rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;line-height:1;transition:transform .25s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:16rem;padding:0 1.1rem 1rem}
+
+/* Comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment-list{display:grid;gap:1rem;margin-top:1rem}
+.comment{display:grid;grid-template-columns:2.2rem 1fr;gap:.7rem}
+.avatar{
+  width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#ff8fa3);
+  color:#fff;font-size:.82rem;font-weight:700;display:grid;place-items:center;
+}
+.comment .who{font-size:.87rem;font-weight:700}
+.comment .who span{font-weight:400;color:var(--ink-2);font-size:.78rem;margin-left:.4rem}
+.comment p{margin:.15rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.hidden-comment{display:none}
+.more-link{font:inherit;font-size:.88rem;font-weight:600;background:none;border:none;color:var(--brand-dark);cursor:pointer;padding:.4rem .2rem;margin-top:.8rem}
+.more-link:hover{text-decoration:underline}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 58%,#d8395a);
+  color:#fff;border-radius:20px;padding:2.2rem 1.6rem;text-align:center;
+  box-shadow:0 14px 34px rgba(142,19,41,.28);
+}
+.cta-band h2{color:#fff;margin:.2rem 0 .6rem}
+.cta-band p{color:rgba(255,255,255,.9);margin:0 auto 1.3rem;max-width:38rem;font-size:.95rem}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#fdecef}
+
+/* Footer */
+.site-footer{background:#1b1f27;color:#c6ccd8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.5px}
+.site-footer a{color:#c6ccd8;font-size:.9rem;display:block;padding:.18rem 0;transition:color .2s}
+.site-footer a:hover{color:#ff9caf}
+.site-footer p{font-size:.88rem;margin:.4rem 0 0;color:#9aa3b2}
+.foot-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;font-size:1.08rem;margin-bottom:.6rem}
+.copy{border-top:1px solid #2c323d;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8a93a3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,1rem);
+  background:#22262e;color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1rem;font-weight:700;
+  box-shadow:0 8px 20px rgba(195,34,63,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,24,32,.55);display:none;place-items:center;padding:1rem;z-index:100;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.5rem;
+  box-shadow:0 22px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin-top:0}
+.modal-card p{color:var(--ink-2);font-size:.93rem}
+.modal-close{float:right;background:none;border:none;font-size:1.3rem;line-height:1;cursor:pointer;color:var(--ink-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .grid-3,.products{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.6rem .9rem 1rem}
+  .nav a{padding:.75rem .8rem}
+  .nav a.cta{text-align:center;margin-top:.4rem}
+  .grid-3,.products{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .hero-media .float{position:static;margin-top:.8rem;max-width:none}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.2rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .search-box{max-width:none}
+  .cta-band{padding:1.7rem 1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="ai荔枝官网 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>ai荔枝<small>AI·LIZHI</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#products">鲜果系列</a></li>
+        <li><a href="#supply">智能供应链</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="cta" href="#contact">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">AI 驱动的鲜果品牌 · 2026 新产季</span>
+        <h1>ai荔枝官网：用<em>AI</em>重新定义一颗荔枝的新鲜度</h1>
+        <p class="lead">ai荔枝把产地气候数据、采后智能分级与全程冷链放在同一条链路上。从枝头到餐桌，每一步都有可读的数据，每一颗都保留刚离枝的清甜。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制官网链接</button>
+          <a class="btn btn-ghost" href="#products">查看鲜果系列</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12 小时</b><span>采后进入预冷</span></div>
+          <div class="stat"><b>46 个</b><span>合作果园基地</span></div>
+          <div class="stat"><b>98.6%</b><span>会员复购满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1596722743901-42e7d6b2a9f9?auto=format&fit=crop&w=1000&q=70" alt="AI荔枝鲜果特写，果皮鲜红带露珠" loading="lazy" width="1000" height="667">
+        <div class="float"><strong>今日溯源</strong> 产地：茂名高州 · 糖度 19.2°</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">BRAND IDEA</span>
+        <h2>ai荔枝的品牌理念：数据不是噱头，是鲜度的保障</h2>
+        <p>鲜荔枝的窗口期极短，传统流转方式依赖经验判断。ai荔枝以模型替代猜测，把气候、成熟度、运输温区纳入同一套决策系统，让消费者在手机上就能看见一颗荔枝的完整旅程。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>产地气候建模</h3>
+          <p>结合果园多年的积温、降水与光照记录，ai荔枝提前预判成熟窗口，把采摘期精确到日，避免过早下树影响风味。</p>
+        </article>
+        <article class="card green">
+          <div class="ico">02</div>
+          <h3>采后智能分级</h3>
+          <p>光学识别果皮色泽与果实形态，配合糖酸比检测，将鲜果分为特级、优选与标准三档，分级结果写入溯源档案。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>全程温区可视</h3>
+          <p>每个周转箱配备温感标签，运输途中的温度曲线实时回传，异常区间会自动触发预警与改派调度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FRESH SERIES</span>
+        <h2>ai荔枝鲜果系列与订阅方案</h2>
+        <p>按品种、口味与配送节奏挑选适合自己的方案。支持关键词搜索与标签筛选，点击心形可记录喜好，收藏后可加入下次订阅。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索鲜果系列</label>
+          <input id="searchInput" type="search" placeholder="搜索：妃子笑、桂味、白糖罂…" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="标签筛选">
+          <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="鲜果" aria-pressed="false">鲜果</button>
+          <button class="tag" type="button" data-tag="订阅" aria-pressed="false">订阅</button>
+          <button class="tag" type="button" data-tag="礼盒" aria-pressed="false">礼盒</button>
+          <button class="tag" type="button" data-tag="加工" aria-pressed="false">加工</button>
+        </div>
+      </div>
+      <p class="count-note" id="countNote">共 6 个方案，当前显示 6 个。</p>
+
+      <div class="products" id="productList">
+        <article class="product" data-tags="鲜果 订阅" data-keywords="妃子笑 早熟 清甜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1587730978400-9d0d0d7ee3b1?auto=format&fit=crop&w=800&q=70" alt="妃子笑荔枝鲜果，果皮红绿相间" loading="lazy" width="800" height="500">
+            <span class="pill">早熟品种</span>
+          </div>
+          <div class="body">
+            <h3>妃子笑 · 早春尝鲜装</h3>
+            <p>果肉爽脆、酸甜平衡，是每年最先到达餐桌的品种。建议冷藏后食用，风味更清亮。</p>
+            <div class="meta"><span>1.5kg / 箱</span><span class="price">¥ 129</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♡ 喜欢 <b>128</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="鲜果" data-keywords="桂味 糯米 桂花香">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518635017498-87f514b751ba?auto=format&fit=crop&w=800&q=70" alt="桂味荔枝，果壳带细腻突起" loading="lazy" width="800" height="500">
+            <span class="pill">人气之选</span>
+          </div>
+          <div class="body">
+            <h3>桂味 · 桂花香优选</h3>
+            <p>果肉紧实、入口带淡淡桂花香，核小肉厚。ai荔枝按糖度区间筛选，保证风味稳定。</p>
+            <div class="meta"><span>1.2kg / 箱</span><span class="price">¥ 158</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♡ 喜欢 <b>246</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="订阅" data-keywords="白糖罂 周订 家庭装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1603039126783-3b6b6b5f6d5c?auto=format&fit=crop&w=800&q=70" alt="白糖罂荔枝家庭订阅装，整齐码放在果箱中" loading="lazy" width="800" height="500">
+            <span class="pill">周订方案</span>
+          </div>
+          <div class="body">
+            <h3>白糖罂 · 家庭周订</h3>
+            <p>每周一次定时配送，按家庭人口配比分量。系统会根据你上一次的评分自动微调品种搭配。</p>
+            <div class="meta"><span>每周 1 箱</span><span class="price">¥ 89 / 周</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♡ 喜欢 <b>173</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="礼盒" data-keywords="礼盒 双拼 赠礼">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?auto=format&fit=crop&w=800&q=70" alt="ai荔枝精装礼盒，内含双品种荔枝" loading="lazy" width="800" height="500">
+            <span class="pill">节日限定</span>
+          </div>
+          <div class="body">
+            <h3>双拼礼盒 · 桂味与糯米糍</h3>
+            <p>两种风味分区摆放，附溯源卡与食用指南。礼盒采用可回收纸浆内衬，适合节日赠礼。</p>
+            <div class="meta"><span>2.0kg / 盒</span><span class="price">¥ 268</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♡ 喜欢 <b>91</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="订阅 礼盒" data-keywords="企业 团购 年度订阅">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?auto=format&fit=crop&w=800&q=70" alt="企业团购荔枝礼箱，批量存放在冷库" loading="lazy" width="800" height="500">
+            <span class="pill">企业方案</span>
+          </div>
+          <div class="body">
+            <h3>企业团购 · 年度鲜果计划</h3>
+            <p>按客户名单分批寄送，支持定制祝福卡与发票寄送。后台可实时查看已寄、在途与签收进度。</p>
+            <div class="meta"><span>20 箱起订</span><span class="price">¥ 1,780 起</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♡ 喜欢 <b>54</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="加工 订阅" data-keywords="荔枝干 果酒 风味">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=800&q=70" alt="低温烘焙荔枝干与荔枝果酒特写" loading="lazy" width="800" height="500">
+            <span class="pill">轻加工</span>
+          </div>
+          <div class="body">
+            <h3>低温荔枝干 · 风味组合</h3>
+            <p>低温烘焙锁住果香，搭配气泡水或热茶皆宜。适合作为季节限定补充装，常温可存。</p>
+            <div class="meta"><span>400g / 罐</span><span class="price">¥ 68</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">♡ 喜欢 <b>77</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip">没有找到匹配的鲜果方案，试试搜索“桂味”“订阅”或切换标签。</div>
+    </div>
+  </section>
+
+  <section id="supply">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">SMART SUPPLY</span>
+        <h2>ai荔枝智能供应链：从枝头到餐桌的每一步</h2>
+        <p style="color:var(--ink-2)">ai荔枝与广东、海南两地的合作社共建标准化果园。采摘当日完成预冷、分级与装箱，夜间发车，次日抵达区域仓，再由本地冷链完成末端配送。每个环节都有时间戳与温区记录，扫码即可查看。</p>
+        <ul class="checks">
+          <li>果园端：采样测糖，判定最佳采摘窗口</li>
+          <li>分选端：机器视觉识别裂果、虫果与色泽偏差</li>
+          <li>运输端：全程温区曲线回传，超出阈值自动改派</li>
+          <li>末端：前置仓按订单分拣，两小时内完成同城送达</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=70" alt="ai荔枝冷链分拣仓内，工作人员正在整理荔枝周转箱" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">BRAND NEWS</span>
+        <h2>ai荔枝品牌动态</h2>
+        <p>关于产季变化、技术更新与会员服务的近期记录，帮助你了解ai荔枝正在发生的事。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="when">2026 年 12 月 18 日</span>
+          <p><strong>冬季风味实验启动：</strong>ai荔枝在研发中心开展荔枝干低温烘焙曲线测试，目标是在不加糖的前提下保留七成以上原果香气。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 11 月 26 日</span>
+          <p><strong>年度订阅反馈出炉：</strong>本年度家庭周订方案共完成 4.2 万次配送，会员评分中“新鲜度”一项平均达到 4.7 分。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 10 月 09 日</span>
+          <p><strong>溯源系统升级：</strong>ai荔枝溯源码新增采收时段与预冷时长字段，消费者扫码后可查看更细的流转记录。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 09 月 02 日</span>
+          <p><strong>果园合作扩展：</strong>新增 6 个合作基地，覆盖高州与从化片区，进一步缩短采后到区域仓的运输距离。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>ai荔枝常见问答</h2>
+        <p>关于产地、溯源、订阅配送与售后，这里列出你最常关心的问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">ai荔枝的鲜果产地主要在哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>ai荔枝目前主要与广东茂名、从化以及海南的合作果园建立直采关系。每个基地都有固定的采收窗口与预冷标准，产地信息会写入每一份订单的溯源页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何查看一颗荔枝的溯源信息？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>打开包装内侧的溯源码，用手机扫描后即可看到品种、产地、采收时段、预冷时长与运输温区的完整记录。若发现记录缺失，可在页面下方反馈，我们会复核并补发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">订阅方案可以随时调整吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以的。家庭周订与企业年度计划都支持调整配送频次与品种偏好，变更在下一个配送周期生效。如遇产季调整，系统会提前通知并提供替换方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">鲜果到手后出现个别坏果怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>请在签收后 24 小时内提交坏果照片与溯源码。经核验后，ai荔枝按坏果比例进行补发或退款，冷链异常导致的批量问题将由客服直接安排整箱重发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">ai荔枝的品牌名有什么含义？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>“ai”代表此品牌以数据与算法参与鲜果的每一个决策环节，“荔枝”是我们唯一专注的品类。ai荔枝希望用技术把这一季节感很强的水果，稳定地送到更多人手里。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">MEMBERS</span>
+        <h2 id="voiceTitle">会员声音</h2>
+        <p>来自订阅会员的真实反馈摘录，帮助新朋友了解ai荔枝的服务细节。</p>
+      </div>
+      <div class="comment-box">
+        <p style="margin:0;color:var(--ink-2);font-size:.93rem">共 4 条会员反馈，展示前 2 条。</p>
+        <div class="comment-list">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="who">林女士 <span>广州 · 周订会员</span></div>
+              <p>收到时果子还是冰的，桂味的桂花香气很明显。溯源码扫出来的预冷时长让我对这个品牌多了一份信任。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <div class="who">陈先生 <span>深圳 · 企业采购</span></div>
+              <p>公司做节日礼盒时选了双拼，客户反馈不错。后台能看到每一箱的签收状态，省了不少对接成本。</p>
+            </div>
+          </div>
+          <div class="comment hidden-comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="who">周同学 <span>杭州 · 尝鲜用户</span></div>
+              <p>第一次买妃子笑，冷链到货没有干瘪。客服还会告诉我大概几天内吃完风味最好，很贴心。</p>
+            </div>
+          </div>
+          <div class="comment hidden-comment">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div>
+              <div class="who">吴女士 <span>佛山 · 年度订阅</span></div>
+              <p>去年整季都订阅了白糖罂，系统会根据我的评分调整配比。希望以后能有更多品种可以选。</p>
+            </div>
+          </div>
+        </div>
+        <button class="more-link" id="moreComments" type="button" aria-expanded="false">展开其余 2 条反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>预约 ai荔枝 2026 新产季体验</h2>
+        <p>留下你的口味偏好与配送城市，我们会为你匹配最合适的品种与配送节奏。ai荔枝官网同步开放个人订阅与企业团购入口。</p>
+        <button class="btn" id="reserveBtn" type="button">立即预约体验</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" style="width:1.3rem;height:1.3rem;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ff7d92,#c3223f 62%,#8e1329);display:inline-block" aria-hidden="true"></span>ai荔枝</div>
+        <p>ai荔枝，专注荔枝品类的智能鲜果品牌。以数据驱动的产地管理与冷链协同，把当季的清甜稳定送到每一张餐桌。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <a href="#brand">品牌理念</a>
+        <a href="#supply">智能供应链</a>
+        <a href="#news">品牌动态</a>
+      </div>
+      <div>
+        <h4>鲜果服务</h4>
+        <a href="#products">鲜果系列</a>
+        <a href="#products">订阅方案</a>
+        <a href="#products">礼盒与加工品</a>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">预约体验</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 ai荔枝官网 版权所有</span>
+      <span>粤ICP备示例号 · 鲜果直采与冷链配送服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约 ai荔枝 新产季体验</h3>
+    <p>填写下方信息，ai荔枝的顾问会在 1 个工作日内联系你，为你推荐适合的品种与配送方案。</p>
+    <p style="background:var(--accent-soft);color:#135540;border-radius:10px;padding:.8rem 1rem;font-size:.9rem">预约成功示例：我们已收到你的体验申请，后续将通过短信告知匹配结果与发货时间。</p>
+    <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"ai荔枝",
+  "alternateName":"AI荔枝",
+  "url":"https://www.ailizhi.example/",
+  "description":"ai荔枝是AI驱动的荔枝智能鲜果品牌，提供鲜果直采、智能分级、冷链配送与订阅服务。",
+  "areaServed":"中国",
+  "slogan":"用AI重新定义一颗荔枝的新鲜度"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"ai荔枝官网",
+  "url":"https://www.ailizhi.example/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('ai荔枝官网链接已复制到剪贴板');
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var searchInput=document.getElementById('searchInput');
+  var tags=document.querySelectorAll('.tag');
+  var items=document.querySelectorAll('#productList .product');
+  var countNote=document.getElementById('countNote');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(item){
+      var itemTags=(item.dataset.tags||'')+' '+(item.dataset.keywords||'');
+      var text=item.textContent.toLowerCase()+' '+itemTags.toLowerCase();
+      var tagOk=activeTag==='全部'||(item.dataset.tags||'').indexOf(activeTag)>-1;
+      var kwOk=kw===''||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      item.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    countNote.textContent='共 '+items.length+' 个方案，当前显示 '+shown+' 个。';
+    emptyTip.style.display=shown===0?'block':'none';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      t.setAttribute('aria-pressed','true');
+      activeTag=t.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('b');
+      var n=parseInt(numEl.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent=liked?n+1:n-1;
+      btn.innerHTML=(liked?'♥ 喜欢 ':'♡ 喜欢 ')+'<b>'+numEl.textContent+'</b>';
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已记录你的喜好，下次推荐会参考':'已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已收藏该方案，可在下次订阅时选用':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var hidden=document.querySelectorAll('.hidden-comment');
+    var expanded=moreBtn.getAttribute('aria-expanded')==='true';
+    hidden.forEach(function(c){c.classList.toggle('hidden-comment',expanded);});
+    moreBtn.setAttribute('aria-expanded',expanded?'false':'true');
+    moreBtn.textContent=expanded?'展开其余 2 条反馈':'收起反馈';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 预约弹窗 */
+  var modal=document.getElementById('modal');
+  function openModal(){modal.classList.add('open');}
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('reserveBtn').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+})();
+</script>
+</body>
+</html>
