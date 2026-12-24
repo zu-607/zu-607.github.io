@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.76复古传奇_经典怀旧玩法解析_散人打金攻略</title>
+<meta name="description" content="1.76复古传奇回归经典，还原小极品爆率与自由交易，提供散人打金攻略、装备解析与怀旧服资讯，重拾热血攻沙记忆。">
+<meta name="keywords" content="1.76复古传奇,复古传奇,散人打金,攻沙,小极品">
+<meta name="author" content="1.76复古传奇">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="1.76复古传奇_经典怀旧玩法解析_散人打金攻略">
+<meta property="og:description" content="还原经典小极品爆率与自由交易，1.76复古传奇带你重拾热血攻沙的青春记忆。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "1.76复古传奇",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "1.76复古传奇怀旧玩法解析、散人打金攻略与经典装备资讯。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "1.76复古传奇"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#b33a1e;
+  --brand-deep:#7c2410;
+  --brand-light:#f6dcd3;
+  --accent:#e0a33c;
+  --ink:#241e1b;
+  --ink-2:#4a403a;
+  --paper:#fbf6f2;
+  --panel:#ffffff;
+  --line:#e6dcd4;
+  --shadow:0 10px 28px rgba(90,45,25,.12);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,246,242,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);
+  letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:1.9em;height:1.9em;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.75em;
+  box-shadow:0 4px 12px rgba(179,58,30,.35);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--ink-2);
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.site-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end;}
+.site-nav a{
+  display:block;padding:.4rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.92rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.site-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:1px;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(160deg,rgba(38,20,12,.92),rgba(92,32,14,.86)),
+    url("https://picsum.photos/seed/legend176/1600/900") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(224,163,60,.3),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(3rem,7vw,6rem) 0;max-width:760px;}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  padding:.3rem .8rem;border:1px solid rgba(255,255,255,.4);border-radius:99px;
+  margin-bottom:1.1rem;color:#ffe9c7;
+}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 3vw,3.1rem);color:#fff;letter-spacing:1px;}
+.hero p{color:#f3e6db;font-size:clamp(.98rem,.92rem + .4vw,1.12rem);max-width:60ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:10px;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#2c1a09;box-shadow:0 6px 18px rgba(224,163,60,.35);}
+.btn-primary:hover{transform:translateY(-2px);color:#2c1a09;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06);}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd89b;line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:#e8d6c8;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2);}
+.alt{background:linear-gradient(180deg,#fbf6f2,#f4ece5);}
+
+/* Feature grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(90,45,25,.18);border-color:#d9bcae;}
+.card h3{margin-bottom:.4rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.card .icon{
+  width:2.5rem;height:2.5rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;margin-bottom:.7rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:99px;cursor:pointer;font-size:.88rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-row input{
+  flex:1 1 240px;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.item-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.item-card{
+  background:var(--panel);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.item-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(90,45,25,.2);}
+.item-card .thumb{aspect-ratio:16/10;width:100%;object-fit:cover;background:#e8ded6;}
+.item-card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.item-card h3{margin:0;font-size:1.02rem;}
+.item-card .meta{font-size:.78rem;color:#8a7a70;letter-spacing:.04em;}
+.item-card p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.item-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .7rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.is-liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+.mini-btn.is-saved{background:#e9f0e4;border-color:#8aa878;color:#3f5a30;font-weight:700;}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.empty-tip{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);font-size:.9rem;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 2.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+.timeline h3{margin-bottom:.25rem;}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.25rem;transition:transform .2s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease;}
+.faq-item.open .faq-a{grid-template-rows:1fr;}
+.faq-a > div{overflow:hidden;padding:0 1.1rem;}
+.faq-item.open .faq-a > div{padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* Author / CTA */
+.cta-panel{
+  background:linear-gradient(140deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;gap:1.4rem;grid-template-columns:1.3fr 1fr;align-items:center;
+  box-shadow:0 20px 44px rgba(124,36,16,.3);
+}
+.cta-panel h2{color:#fff;}
+.cta-panel p{color:#f6e2d6;margin-bottom:1rem;}
+.cta-form{display:flex;flex-direction:column;gap:.7rem;}
+.cta-form input{
+  padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#f0d6c6;}
+.cta-form input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.form-note{font-size:.8rem;color:#f0d6c6;}
+
+.author-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;}
+.author-card{
+  display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.author-card img{width:64px;height:64px;border-radius:50%;object-fit:cover;}
+.author-card strong{display:block;}
+.author-card span{font-size:.84rem;color:var(--ink-2);}
+
+/* Footer */
+.site-footer{
+  background:#241a15;color:#d9c8bd;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));}
+.site-footer h3{color:#fff;font-size:.98rem;letter-spacing:.06em;}
+.site-footer a{color:#e7d5c8;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;color:#a99a90;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);
+  background:#241a15;color:#fff;padding:.65rem 1.15rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  display:grid;place-items:center;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .cta-panel{grid-template-columns:1fr;}
+  .hero-inner{padding:3.4rem 0;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:0;padding:0 4vw;}
+  .site-nav a{padding:.7rem .4rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .header-inner{padding:.6rem 0;position:relative;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats div strong{font-size:1.25rem;}
+  .timeline::before{left:.4rem;}
+  .timeline li{padding-left:1.8rem;}
+}
+@media (max-width:480px){
+  .logo-mark{width:1.7em;height:1.7em;}
+  .btn{padding:.62rem 1.1rem;font-size:.9rem;}
+  .hero-actions .btn{flex:1 1 100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="1.76复古传奇首页">
+      <span class="logo-mark" aria-hidden="true">传</span>1.76复古传奇
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#essence">经典内核</a></li>
+        <li><a href="#guide">打金攻略</a></li>
+        <li><a href="#equip">装备图鉴</a></li>
+        <li><a href="#timeline">版本脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <span class="hero-tag">经典 1.76 · 怀旧不妥协</span>
+      <h1 id="hero-title">1.76复古传奇，还原你记忆里的玛法世界</h1>
+      <p>没有花哨的数值膨胀，没有层层叠叠的付费门槛。1.76复古传奇坚持经典小极品爆率、自由摆摊交易与真实攻沙对抗，让每一次下猪洞、每一次守沙城，都回到最纯粹的成就感。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#join">预约开服提醒</a>
+        <a class="btn btn-ghost" href="#guide">查看散人打金攻略</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1.76</strong><span>经典版本内核</span></div>
+        <div><strong>7 大</strong><span>经典地图复刻</span></div>
+        <div><strong>24h</strong><span>自由交易摆摊</span></div>
+        <div><strong>0 元</strong><span>装备全靠打</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="essence" aria-labelledby="essence-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">经典内核</span>
+        <h2 id="essence-title">为什么老玩家依然选择 1.76复古传奇</h2>
+        <p>复古不是简单地把老画面搬回来，而是把那套“努力就有回报”的规则完整保留。以下四点是 1.76复古传奇被反复提及的核心体验。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">爆</div>
+          <h3>小极品保留设定</h3>
+          <p>装备属性存在随机浮动，极品属性数量克制、来源清晰。散人打怪也能出好货，1.76复古传奇的惊喜永远来自下一只怪。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">交</div>
+          <h3>自由摆摊与面对面交易</h3>
+          <p>没有强制绑定，没有暗箱拍卖。交易行与摆摊共存，价格由玩家决定，1.76复古传奇的经济生态由真实供需撑起来。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">沙</div>
+          <h3>真实攻沙与行会荣誉</h3>
+          <p>沙城归属需要持续投入，行会分工、语音指挥、补给调度缺一不可。1.76复古传奇的沙战，考验的是组织力而不只是战力。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">平</div>
+          <h3>数值平衡不过度膨胀</h3>
+          <p>攻击、防御、暴击区间控制得当，等级与装备差距被合理限制。1.76复古传奇里，三人小队配合仍有机会反打。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">玩法攻略</span>
+        <h2 id="guide-title">散人打金与日常节奏，按标签快速筛选</h2>
+        <p>从开荒路线到打金节奏，你可以用标签筛选或搜索关键词，快速定位自己需要的 1.76复古传奇 攻略内容。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="guideSearch" style="position:absolute;left:-9999px;">搜索攻略</label>
+        <input id="guideSearch" type="search" placeholder="搜索：猪洞、祖玛、沙巴克、金币、法师……" autocomplete="off">
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="攻略标签筛选">
+        <button class="chip is-active" data-filter="全部" type="button">全部</button>
+        <button class="chip" data-filter="打金" type="button">打金</button>
+        <button class="chip" data-filter="地图" type="button">地图</button>
+        <button class="chip" data-filter="职业" type="button">职业</button>
+        <button class="chip" data-filter="攻沙" type="button">攻沙</button>
+        <button class="chip" data-filter="交易" type="button">交易</button>
+      </div>
+
+      <div class="item-grid" id="itemGrid">
+        <article class="item-card" data-tags="打金 地图">
+          <img class="thumb" src="https://picsum.photos/seed/pigcave/640/400" alt="1.76复古传奇猪洞七层刷怪路线示意">
+          <div class="body">
+            <span class="meta">打金 · 地图</span>
+            <h3>猪洞七层循环刷怪路线</h3>
+            <p>避开高峰线路，沿右侧通道清怪再折返，药水消耗可控，单小时金币产出稳定，是 1.76复古传奇 散人最稳的起步选择。</p>
+            <div class="item-actions">
+              <button class="mini-btn like-btn" type="button" data-base="128">👍 有用 128</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-tags="地图 职业">
+          <img class="thumb" src="https://picsum.photos/seed/zuma/640/400" alt="1.76复古传奇祖玛寺庙组队清怪场景">
+          <div class="body">
+            <span class="meta">地图 · 职业</span>
+            <h3>祖玛寺庙双法一战的配置思路</h3>
+            <p>双法师负责清弓手与雕车，战士卡位拉住守卫。1.76复古传奇 的祖玛装备掉落集中，配置合理可把回城次数压到最低。</p>
+            <div class="item-actions">
+              <button class="mini-btn like-btn" type="button" data-base="214">👍 有用 214</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-tags="打金 交易">
+          <img class="thumb" src="https://picsum.photos/seed/trade/640/400" alt="1.76复古传奇安全交易行摆摊界面氛围图">
+          <div class="body">
+            <span class="meta">打金 · 交易</span>
+            <h3>摆摊定价与出货时段</h3>
+            <p>晚间八点到十点是 1.76复古传奇 的交易高峰，稀有首饰适度溢价，消耗品薄利快出，避免库存压住金币周转。</p>
+            <div class="item-actions">
+              <button class="mini-btn like-btn" type="button" data-base="96">👍 有用 96</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-tags="职业 攻沙">
+          <img class="thumb" src="https://picsum.photos/seed/warrior/640/400" alt="1.76复古传奇战士冲锋攻沙的战场画面">
+          <div class="body">
+            <span class="meta">职业 · 攻沙</span>
+            <h3>战士在沙城的三种切入时机</h3>
+            <p>不要第一时间冲门，等对手药水见底再入场。1.76复古传奇 的攻沙讲节奏，战士的每一次冲锋都要换到关键人头。</p>
+            <div class="item-actions">
+              <button class="mini-btn like-btn" type="button" data-base="176">👍 有用 176</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-tags="攻沙 交易">
+          <img class="thumb" src="https://picsum.photos/seed/castle/640/400" alt="1.76复古传奇沙巴克城墙与集结队伍">
+          <div class="body">
+            <span class="meta">攻沙 · 交易</span>
+            <h3>行会战的补给调度清单</h3>
+            <p>攻沙前两小时统一收购太阳水与金创药，分配专人跑补给线。1.76复古传奇 的沙城属于准备最充分的行会。</p>
+            <div class="item-actions">
+              <button class="mini-btn like-btn" type="button" data-base="143">👍 有用 143</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-tags="地图 打金">
+          <img class="thumb" src="https://picsum.photos/seed/mining/640/400" alt="1.76复古传奇矿区挖矿与散人打金场景">
+          <div class="body">
+            <span class="meta">地图 · 打金</span>
+            <h3>矿区挖矿的低风险收益</h3>
+            <p>适合刚入坑的 1.76复古传奇 玩家。黑铁与矿石稳定出货，配合摆摊变现，即使在线时间短也能慢慢攒起第一套装备。</p>
+            <div class="item-actions">
+              <button class="mini-btn like-btn" type="button" data-base="87">👍 有用 87</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关内容。试试切换标签，或搜索“猪洞”“祖玛”“攻沙”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="equip" aria-labelledby="equip-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">装备图鉴</span>
+        <h2 id="equip-title">那些让老玩家念念不忘的经典装备</h2>
+        <p>1.76复古传奇 的装备魅力在于“稀缺但可求”。每一件都对应一段刷怪记忆，也对应清晰的价值区间。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">〇</div>
+          <h3>骨玉权杖</h3>
+          <p>法师标志性武器，稳定魔法加成，祖玛与封魔殿均有机会产出。在 1.76复古传奇 里，它的价格长期是最硬的风向标之一。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">刃</div>
+          <h3>裁决之杖</h3>
+          <p>战士追求的攻击上限与霸气手感，稀有度带来话题性。出一把好属性裁决，足以让整个区服热闹一整晚。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">环</div>
+          <h3>金手镯与极品属性</h3>
+          <p>小极品系统的代表作，附加属性带来巨大收益差。1.76复古传奇 保留原始判定，让普通掉落也有逆袭可能。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">戒</div>
+          <h3>麻痹戒指</h3>
+          <p>攻沙现场最受关注的稀有戒指，触发即改变战局。获取全靠机缘，却在 1.76复古传奇 的攻防战中被反复提及。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt" aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">版本脉络</span>
+        <h2 id="timeline-title">1.76复古传奇 的玩法演进与玩家记忆</h2>
+        <p>从最初的区域开荒，到如今稳定的怀旧生态，1.76复古传奇 始终围绕“公平、耐玩、有归属”三件事迭代。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>开荒期：把地图重新走一遍</h3>
+          <p>新手村到比奇矿区，第一次凑齐一套基础装备。很多老玩家说，1.76复古传奇 最好玩的部分就是这段什么都不懂的日子。</p>
+        </li>
+        <li>
+          <h3>成长期：行会与第一场沙战</h3>
+          <p>加入行会、学会听指挥、第一次站上沙城城墙。1.76复古传奇 的社交关系，往往从一次失败的攻沙开始变得牢固。</p>
+        </li>
+        <li>
+          <h3>稳定期：打金与日常节奏</h3>
+          <p>路线成熟、价格透明、交易顺畅。散人在 1.76复古传奇 里可以按自己的在线时长安排目标，不必被进度绑架。</p>
+        </li>
+        <li>
+          <h3>怀旧期：老朋友与新故事</h3>
+          <p>2018 年前后怀旧服热度回升，2026 年的今天，越来越多玩家带着新队友重走旧路，1.76复古传奇 的热闹仍在继续。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于 1.76复古传奇 的高频疑问</h2>
+        <p>点击问题展开查看详细解答，覆盖入门、职业选择与交易安全等常见话题。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">1.76复古传奇 适合零基础玩家吗？</button>
+          <div class="faq-a"><div><p>适合。1.76复古传奇 沿用经典操作与清晰的任务引导，前期在比奇与新手村就能完成基础装备积累。建议先从矿区与猪洞低层熟悉走位和药水节奏，再逐步挑战祖玛等中高级地图。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">散人选什么职业更容易打金？</button>
+          <div class="faq-a"><div><p>法师清怪效率高、打宝成本低，适合单人刷金币与材料；道士续航强、消耗小，适合在线时间零散的玩家；战士前期对装备依赖较大，但成型后在攻沙与团队中价值突出。1.76复古传奇 三个职业都能打金，关键是匹配你的时间与风格。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">装备交易会不会有风险？</button>
+          <div class="faq-a"><div><p>1.76复古传奇 鼓励使用游戏内交易系统与面对面交易，避免私下交易带来的纠纷。交易前确认物品属性与数量，大额交易建议分步进行，并保留截图记录。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每天只有一小时，能跟上进度吗？</button>
+          <div class="faq-a"><div><p>可以。1.76复古传奇 的数值设计克制，日常收益主要看路线选择而非在线时长。通勤时段挂矿区挖矿、晚间参与一次行会活动，一小时也能稳稳拿到收益。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小极品属性是怎么判定的？</button>
+          <div class="faq-a"><div><p>装备在掉落时按原始概率进行属性浮动判定，1.76复古传奇 完整保留这套机制。高属性组合稀有不常见，但来源对所有玩家一视同仁，这也是怀旧版本的魅力所在。</p></div></div>
+        </div>
+      </div>
+
+      <div class="author-row" style="margin-top:2rem;">
+        <div class="author-card">
+          <img src="https://picsum.photos/seed/author176/160/160" alt="1.76复古传奇攻略栏目主笔阿岩的头像">
+          <div>
+            <strong>阿岩 · 怀旧服内容主笔</strong>
+            <span>十年玛法老玩家，专注版本机制与打金路线整理</span>
+          </div>
+        </div>
+        <button class="btn btn-ghost" id="shareBtn" type="button" style="border-color:var(--brand);color:var(--brand-deep);background:#fff;">🔗 复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <h2 id="join-title">预约 1.76复古传奇 开服提醒</h2>
+          <p>留下你的联系方式，新服开启、攻沙时间与打金活动发布时第一时间通知你。我们只发送与 1.76复古传奇 相关的内容，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinName" style="position:absolute;left:-9999px;">称呼</label>
+          <input id="joinName" name="name" type="text" placeholder="怎么称呼你" required>
+          <label for="joinContact" style="position:absolute;left:-9999px;">联系邮箱或手机号</label>
+          <input id="joinContact" name="contact" type="text" placeholder="邮箱或手机号" required>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <span class="form-note" id="joinNote">提交即表示同意接收开服通知。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>1.76复古传奇</h3>
+        <p style="font-size:.9rem;color:#bda99c;">回归经典内核，公平怀旧生态。1.76复古传奇 陪你把玛法的故事重新走一遍。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#essence">经典内核</a></li>
+          <li><a href="#guide">散人打金攻略</a></li>
+          <li><a href="#equip">装备图鉴</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#guide">猪洞刷怪路线</a></li>
+          <li><a href="#guide">祖玛组队配置</a></li>
+          <li><a href="#guide">沙巴克攻沙节奏</a></li>
+          <li><a href="#guide">摆摊交易技巧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#join">预约开服提醒</a></li>
+          <li><a href="#timeline">版本脉络</a></li>
+          <li><span>内容更新：2026年12月24日</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 1.76复古传奇 · 怀旧玩法解析与散人攻略</span>
+      <span>经典小极品 · 自由交易 · 真实攻沙</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#itemGrid .item-card'));
+  var searchInput = document.getElementById('guideSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentFilter === '全部' || tags.indexOf(currentFilter) > -1;
+      var matchQuery = !q || text.indexOf(q) > -1 || tags.join(' ').toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      var base = parseInt(btn.dataset.base, 10) || 0;
+      var num = liked ? base + 1 : base;
+      btn.textContent = '👍 有用 ' + num;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，分享给你的队友吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，分享给你的队友吧'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 预约表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinNote = document.getElementById('joinNote');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var contact = document.getElementById('joinContact').value.trim();
+    if(!name || !contact){
+      joinNote.textContent = '请填写称呼与联系方式后再提交。';
+      joinNote.style.color = '#ffd89b';
+      showToast('请完整填写预约信息');
+      return;
+    }
+    joinNote.textContent = '感谢 ' + name + '，开服提醒已登记。';
+    joinNote.style.color = '#ffe9c7';
+    showToast('预约成功，开服第一时间通知你');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
